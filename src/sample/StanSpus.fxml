@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.*?>
+<?import java.lang.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="602.0" style="-fx-background-image:url('C:\Users\Dell\Desktop\Kursova_Zaharchyk_2PI_20b\src\image\castle.png');x" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="sample.StanController">
+    <children>
+      <ImageView fitHeight="400.0" fitWidth="608.0" layoutY="-2.0" opacity="0.71" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../image/backg.png" />
+         </image>
+      </ImageView>
+        <Label layoutX="86.0" layoutY="75.0" prefHeight="28.0" prefWidth="73.0" text="Ім'я" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="26.0" />
+            </font>
+        </Label>
+        <Label layoutX="143.0" layoutY="14.0" text="Стан мікрооб'єкту" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="34.0" />
+            </font>
+        </Label>
+        <Label layoutX="27.0" layoutY="171.0" prefHeight="38.0" prefWidth="118.0" text="Команда" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="26.0" />
+            </font>
+        </Label>
+        <Label fx:id="name" layoutX="163.0" layoutY="75.0" prefHeight="28.0" prefWidth="157.0" text="name" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="26.0" />
+            </font>
+        </Label>
+        <Label fx:id="team" layoutX="168.0" layoutY="171.0" prefHeight="36.0" prefWidth="157.0" text="team" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="26.0" />
+            </font>
+        </Label>
+        <Label layoutX="57.0" layoutY="124.0" prefHeight="38.0" prefWidth="90.0" text="Рівень" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="26.0" />
+            </font>
+        </Label>
+        <Label fx:id="level" layoutX="166.0" layoutY="124.0" prefHeight="36.0" prefWidth="157.0" text="level" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="26.0" />
+            </font>
+        </Label>
+        <Label layoutX="15.0" layoutY="223.0" prefHeight="38.0" prefWidth="137.0" text="Активний?" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="26.0" />
+            </font>
+        </Label>
+        <Label fx:id="active" layoutX="168.0" layoutY="223.0" prefHeight="36.0" prefWidth="157.0" text="active" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="26.0" />
+            </font>
+        </Label>
+        <Label layoutX="279.0" layoutY="71.0" prefHeight="38.0" prefWidth="218.0" text="Здоров'я:" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="26.0" />
+            </font>
+        </Label>
+        <Label layoutX="333.0" layoutY="124.0" prefHeight="38.0" prefWidth="81.0" text="Урон:" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="26.0" />
+            </font>
+        </Label>
+        <Label layoutX="268.0" layoutY="171.0" prefHeight="38.0" prefWidth="157.0" text="Швидкість:" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="26.0" />
+            </font>
+        </Label>
+        <Label layoutX="394.0" layoutY="223.0" prefHeight="36.0" prefWidth="26.0" text="X:" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="26.0" />
+            </font>
+        </Label>
+        <Label layoutX="394.0" layoutY="270.0" prefHeight="36.0" prefWidth="26.0" text="Y:" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="26.0" />
+            </font>
+        </Label>
+        <Button layoutX="140.0" layoutY="314.0" mnemonicParsing="false" onMouseClicked="#closeWindow" prefHeight="60.0" prefWidth="291.0" text="Закрити вікно">
+            <font>
+                <Font size="28.0" />
+            </font>
+        </Button>
+        <Label fx:id="health" layoutX="427.0" layoutY="71.0" prefHeight="36.0" prefWidth="157.0" text="health" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="26.0" />
+            </font>
+        </Label>
+        <Label fx:id="damage" layoutX="432.0" layoutY="124.0" prefHeight="36.0" prefWidth="157.0" text="damage" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="26.0" />
+            </font>
+        </Label>
+        <Label fx:id="speed" layoutX="432.0" layoutY="171.0" prefHeight="36.0" prefWidth="157.0" text="speed" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="26.0" />
+            </font>
+        </Label>
+        <Label layoutX="432.0" layoutY="223.0" prefHeight="36.0" prefWidth="157.0" text="x" textFill="WHITE" fx:id="x">
+            <font>
+                <Font name="System Bold" size="26.0" />
+            </font>
+        </Label>
+        <Label fx:id="y" layoutX="432.0" layoutY="270.0" prefHeight="36.0" prefWidth="157.0" text="y" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="26.0" />
+            </font>
+        </Label>
+    </children>
+</Pane>
